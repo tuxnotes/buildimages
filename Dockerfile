@@ -1,1 +1,1 @@
-FROM floci/floci:latest-compat
+FROM floci/floci:latest
